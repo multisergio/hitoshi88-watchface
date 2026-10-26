@@ -1,0 +1,56 @@
+
+{
+  "note": "Hitoshi 88 dark saturated color palettes",
+  "left_lobe": [
+    {"name":"Deep Teal","hex":"#075E50"},
+    {"name":"Emerald","hex":"#086447"},
+    {"name":"Pine Green","hex":"#174C37"},
+    {"name":"Petrol Blue","hex":"#075276"},
+    {"name":"Ocean Teal","hex":"#075B66"},
+    {"name":"Deep Blue","hex":"#123F82"},
+    {"name":"Royal Blue","hex":"#203C91"},
+    {"name":"Midnight Blue","hex":"#172A60"},
+    {"name":"Indigo","hex":"#433078"},
+    {"name":"Violet","hex":"#5B2B83"},
+    {"name":"Plum","hex":"#64234F"},
+    {"name":"Ruby","hex":"#871E35"},
+    {"name":"Burgundy","hex":"#70213A"},
+    {"name":"Dark Red","hex":"#7B2427"},
+    {"name":"Burnt Orange","hex":"#873D20"},
+    {"name":"Bronze","hex":"#765020"},
+    {"name":"Olive","hex":"#4F5422"},
+    {"name":"Graphite","hex":"#41464B"},
+    {"name":"Smoky Silver","hex":"#55545A"},
+    {"name":"Dark Taupe","hex":"#57483D"}
+  ],
+  "right_lobe": [
+    {"name":"Deep Teal","hex":"#075E50"},
+    {"name":"Emerald","hex":"#086447"},
+    {"name":"Pine Green","hex":"#174C37"},
+    {"name":"Petrol Blue","hex":"#075276"},
+    {"name":"Ocean Teal","hex":"#075B66"},
+    {"name":"Deep Blue","hex":"#123F82"},
+    {"name":"Royal Blue","hex":"#203C91"},
+    {"name":"Midnight Blue","hex":"#172A60"},
+    {"name":"Indigo","hex":"#433078"},
+    {"name":"Violet","hex":"#5B2B83"},
+    {"name":"Plum","hex":"#64234F"},
+    {"name":"Ruby","hex":"#871E35"},
+    {"name":"Burgundy","hex":"#70213A"},
+    {"name":"Dark Red","hex":"#7B2427"},
+    {"name":"Burnt Orange","hex":"#873D20"},
+    {"name":"Bronze","hex":"#765020"},
+    {"name":"Olive","hex":"#4F5422"},
+    {"name":"Graphite","hex":"#41464B"},
+    {"name":"Smoky Silver","hex":"#55545A"},
+    {"name":"Dark Taupe","hex":"#57483D"}
+  ],
+  "logo_colors": [
+    "#00CBB1",
+    "#168BFF",
+    "#F04455",
+    "#D8A94B",
+    "#A66BFF",
+    "#D8E0E5"
+  ]
+}
